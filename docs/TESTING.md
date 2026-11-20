@@ -92,7 +92,10 @@ Across the four deliveries:
 - no joint-state cache recovery was needed.
 
 Placement error is measured at the moment the table's contact sensor confirmed the
-container. Its source:
+container. The equations (target, placement error, tilt, success, mean / SD, Wilson
+interval, real-time factor, lateness, % change) are Equations (7.1)-(7.10) in Section 7.1.2
+of the report, exactly as `tools/scoring.py`, `scripts/delivery.py` and
+`tools/measure_rtf.py` compute them. Its source:
 - the robot lines up within 0.5 mm of the slot (the tolerance of the fine line-up), on the
   side it comes from;
 - the containers sit 1.1-1.3 mm -x of their slot after spawning.

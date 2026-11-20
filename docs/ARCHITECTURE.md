@@ -1,8 +1,9 @@
 # TrackMed - architecture
 
 TrackMed runs entirely in simulation: ROS 2 Humble + Gazebo Fortress (`ign gazebo` 6.16) on
-Ubuntu 22.04. The physical robot (Hiwonder JetArm Pro on a mecanum chassis) was not usable
-for the final evaluation, so the Gazebo model is the deliverable. Everything the robot does
+Ubuntu 22.04. The physical robot (Hiwonder JetArm Pro on a mecanum chassis) had technical
+faults and limited customer support was available in the UAE, so the Gazebo model, built
+from the manufacturer's robot model, is the deliverable. Everything the robot does
 is closed-loop on simulated feedback (joint states, odometry, camera images, contact
 sensors), never on wall-clock sleeps: on the 2-core development VM, 1 simulated second
 takes 10-20 real seconds.
@@ -111,6 +112,9 @@ It lowers again when the container has been removed for 3 s. One process
 - **Route planner** (`scripts/route_planner.py`): Dijkstra on the line graph of
   `config/hospital_map.yaml`; outputs the markers on the way with an action each
   (pass / straight / left / right / stop) and whether the robot must turn round first.
+  Binary heap (`heapq`) with lazy deletion, early exit at the destination: O((V + E) log V);
+  V = 8, E = 7. Pseudocode and a worked example (home -> Room 3, 5.47 m) are in Section
+  5.12.5 of the report.
 - **Route follower** (`scripts/route_follower.py`): the unchanged line follower plus a
   look-ahead band that sees markers early. Every marker must match the plan (colour,
   order, odometry window), otherwise the robot stops with an error. Junctions:

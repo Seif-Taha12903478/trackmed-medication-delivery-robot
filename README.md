@@ -17,7 +17,8 @@ Several patients and rooms are handled by a scheduler:
 - every delivery is scored automatically from ground truth.
 
 The whole system runs in ROS 2 Humble + Gazebo Fortress. That simulation is the final
-deliverable, because the physical robot was not usable for the final evaluation.
+deliverable: the physical robot had technical faults and limited customer support was available in the UAE, so the system was
+implemented and evaluated in simulation built from the manufacturer's robot model.
 
 **Course:** Senior Design Project - American University of Ras Al Khaimah, Department of
 Computer Science and Engineering, Fall 2026. **Supervisor:** Dr. Arfan Ghani.
