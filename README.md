@@ -21,7 +21,7 @@ deliverable: the physical robot had technical faults and limited customer suppor
 implemented and evaluated in simulation built from the manufacturer's robot model.
 
 **Course:** Senior Design Project - American University of Ras Al Khaimah, Department of
-Computer Science and Engineering, Fall 2026. **Supervisor:** Dr. Arfan Ghani.
+Computer Science and Engineering, Fall 2026. **Supervisor:** Prof. Arfan Ghani.
 
 **Team:** Seif Elwalid Elsenousy Taha, Mohammed Yousef Ahmed Hajeeh Alblooshi, Salem Alnuaimi,
 Yousef Abdulla Yousef Abdulla Bin Salman.
