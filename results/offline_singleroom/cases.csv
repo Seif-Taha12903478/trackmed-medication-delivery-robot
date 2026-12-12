@@ -1,0 +1,4 @@
+case,result,time_to_stop_s,max_offpath_cm,stop_x,stop_y,stop_yaw_deg
+Nominal start,arrived,38.8,2.9,1.6993,1.4767,89.98
+"Start offset 4 cm, 9 deg",arrived,39.6,4.1,1.6993,1.4818,89.98
+Return trip,arrived,38.1,2.8,0.0608,-0.0008,179.98
